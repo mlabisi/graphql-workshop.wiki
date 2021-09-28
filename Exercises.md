@@ -7,7 +7,7 @@ Info:
 
 Before we can begin to interact with a GraphQL API, we first have to understand what exactly a GraphQL server is! 
 
-A GraphQL Server is a graph of data made available to clients by a well-defined schema behind a single API endpoint.
+> A GraphQL Server is a graph of data made available to clients by a well-defined schema behind a single API endpoint.
 
 Let's break down this definition to truly understand what a GraphQL API is.
 
