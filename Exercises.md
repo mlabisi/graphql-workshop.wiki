@@ -1,6 +1,6 @@
 # Exercise #1
 
-Goals:
+Info:
 - Review Root Query (get) vs Root Mutation (post)
 - Go over an example of a query request
 - Go over an example of a mutation request
