@@ -152,7 +152,7 @@ we create the new `MenuItem` and then fetch the new object's `id`, `name` and `p
     "data": {
         "addMenuItem": {
             "id": 10,
-            "name": "Cinammon Latte",
+            "name": "Cinnamon Latte",
             "price": 5.00
         }
     }
