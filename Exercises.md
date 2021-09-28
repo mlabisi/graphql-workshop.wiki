@@ -74,14 +74,20 @@ type RootQuery {
 }
 ```
 
-RootMutation
+```
+type RootMutation {
+    addMenuItem(name: String, price: Float): MenuItem
+}
+```
 
 Schema
 -
-
-query: RootQuery
-
-mutation: RootMutation
+```
+schema {
+    query: RootQuery
+    mutation: RootMutation
+}
+```
 
 GraphQL API endpoint
 -
