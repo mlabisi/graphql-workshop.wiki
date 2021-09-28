@@ -1,6 +1,6 @@
-***Exercise #1:***
+# Exercise #1
 
-Info:
+Goals:
 - Review Root Query (get) vs Root Mutation (post)
 - Go over an example of a query request
 - Go over an example of a mutation request
@@ -157,7 +157,7 @@ Prompt:
 - Prompt for participants to write a query request
 - Prompt for participants to write a mutation request
 
-***Exercise #2:***
+# Exercise #2
 
 Info:
 - Review Inputs
@@ -166,7 +166,7 @@ Info:
 Prompt:
 - Prompt for participants to write a get request with inputs
 
-***Exercise #3:***
+# Exercise #3
 
 Info:
 - Review aliases
@@ -175,7 +175,7 @@ Info:
 Prompt:
 - Prompt for participants to write a post request with aliases
 
-***Exercise #4:***
+# Exercise #4
 
 Info:
 - Review fragments
@@ -184,7 +184,7 @@ Info:
 Prompt:
 - Prompt for participants to write a post request with fragments
 
-***Exercise #5:***
+# Exercise #5
 
 Info:
 - Review dynamic query variables
