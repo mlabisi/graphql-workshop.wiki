@@ -23,6 +23,6 @@ Public GraphQL API’s:
 
 [SpaceX GraphQL API](https://api.spacex.land/graphql/)
 
-[Starwars GraphQL API](https://studio.apollographql.com/sandbox/explorer?
-_gl=1%2Adip3bz%2A_ga%2AMTU2OTY1MzE5LjE2MjM4MDIxMTA.%2A_ga_0BGG5V2W2K%2AMTYzMzYyODYwMS4xNy4xLjE2MzM2MjkzNzMuMA..)
+[Starwars GraphQL API](https://studio.apollographql.com/sandbox/explorer?_gl=1%2Adip3bz%2A_ga%2AMTU2OTY1MzE5LjE2MjM4MDIxMTA.%2A_ga_0BGG5V2W2K%2AMTYzMzYyODYwMS4xNy4xLjE2MzM2MjkzNzMuMA..)
+
 [Yelp GraphQL API](https://www.yelp.com/developers/graphql/guides/intro)
