@@ -5,4 +5,4 @@ Welcome to the graphql-workshop wiki!
 3. [Exercises](https://github.com/mlabisi/graphql-workshop/wiki/3.-Exercises)
 
 
-GraphQL API: [tinyurl.com/coffeeland-graphql](tinyurl.com/coffeeland-graphql)
+GraphQL API: [tinyurl.com/coffeeland-graphql](https://tinyurl.com/coffeeland-graphql)
